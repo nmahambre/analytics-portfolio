@@ -3,6 +3,7 @@
 When a municipal airport or a former military base opens to commercial traffic, airlines, airport operators and public authorities all want to know what travellers will pay. This project predicts the average fare on a US city-to-city route from its distance, competition, congestion and the size and wealth of the cities it connects, and then asks how well that can be done **before the route exists**.
 
 **Tools:** R (ranger, gbm, ggplot2, R Markdown), Analytic Solver, SAP Analytics Cloud
+
 **Methods:** multiple linear regression with feature engineering, random forest, gradient boosting, k-nearest neighbors, neural networks, repeated cross-validation
 
 ## Key results

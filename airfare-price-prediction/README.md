@@ -40,7 +40,7 @@ The random forest barely loses accuracy and becomes the best model for planning 
 
 ![Predicted fare on a planned route](analysis/figures/scenario-1.png)
 
-On a planned route between two median-sized cities, the pre-opening model predicts fares about $70 to $80 lower on short and medium business routes when Southwest serves them. The gap narrows on long routes and vacation markets.
+On a planned route between two median-sized cities, the pre-opening model predicts fares about $65 to $90 lower on business routes of up to about 1,100 miles when Southwest serves them, and about $30 to $40 lower on longer routes. The gap is smaller on vacation routes, which already have lower fares.
 
 ## Project structure
 
@@ -76,7 +76,7 @@ All random steps use fixed seeds, so the numbers above are reproduced exactly.
 
 ## Background and data
 
-The first phase of this project compared four model types in Analytic Solver (regression, regression tree, k-nearest neighbors and a neural network), regression models in R and a Smart Predict model in SAP Analytics Cloud, all scored on one shared partition. The full write-up is in the **[project report](report/Airfare_Price_Prediction_Report.pdf)**. This repository rebuilds the analysis in open-source R and adds the tree ensembles, cross-validation, the pre-opening analysis and the scenario.
+The first phase of this project compared four model types in Analytic Solver (regression, regression tree, k-nearest neighbors and a neural network), regression models in R and a Smart Predict model in SAP Analytics Cloud, all scored on one shared partition. The full write-up is in the **[project report](report/Airfare_Price_Prediction_Report.pdf)**. This project rebuilds the analysis in open-source R and adds the tree ensembles, cross-validation, the pre-opening analysis and the scenario.
 
 The data are the Airfares dataset from *Data Mining for Business Analytics* (Shmueli et al.), covering 638 routes from Q3 1996 to Q2 1997. The dollar figures reflect that period; the method carries over to current data.
 

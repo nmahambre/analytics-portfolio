@@ -1,0 +1,7 @@
+"model","RMSE","MAE","MAPE","R2"
+"Gradient boosting",23.726,17.255,12.538,0.902
+"SAP Analytics Cloud Smart Predict",25.21,16.76,11.7,0.889
+"Random forest",28.047,20.436,14.059,0.862
+"Neural network (Analytic Solver)",33.67,25.74,18.48,0.802
+"Improved regression",34.033,26.279,18.516,0.798
+"Linear regression",36.086,28.075,21.55,0.772

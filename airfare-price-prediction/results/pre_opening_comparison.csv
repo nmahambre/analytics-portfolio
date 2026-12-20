@@ -1,0 +1,5 @@
+"Model","All 13 predictors","Pre-opening only","Increase"
+"Linear regression",36.09,39.06,2.98
+"Improved regression",34.03,38.34,4.31
+"Random forest",28.05,29.65,1.6
+"Gradient boosting",23.73,31.33,7.6
